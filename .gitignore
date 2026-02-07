@@ -1,0 +1,20 @@
+# Editor and OS files
+*.swp
+*~
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Node modules (not used here but safe to ignore)
+node_modules/
+
+# Other
+Thumbs.db
